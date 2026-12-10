@@ -24,7 +24,7 @@ export async function incrementProductStock(conn, productId, quantity) {
 
 export async function createOrderHeader(
   conn,
-  { numero, utilisateur_id, adresse_livraison, statut = 'CONFRIME', montant_total }
+  { numero, utilisateur_id, adresse_livraison, statut = 'CONFIRME', montant_total }
 ) {
   const [result] = await conn.query(
     `INSERT INTO commandes (numero, utilisateur_id, adresse_livraison, statut, montant_total)
