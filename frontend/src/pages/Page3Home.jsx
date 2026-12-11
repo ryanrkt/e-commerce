@@ -14,7 +14,7 @@ export default function Page3Home() {
             <span className="text-secondary">expérience d'achat</span>
           </h1>
           <p className="mt-6 text-lg text-slate-300 max-w-xl mx-auto">
-            SHOPGO est votre plateforme e-commerce simple et rapide. Gérez vos produits, passez des commandes et suivez vos ventes en toute simplicité.
+            SHOPGO faite votre achat simple et rapide. Gérez vos produits, passez des commandes et suivez vos ventes en toute simplicité.
           </p>
           <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
             <Link to="/catalogue" className="bg-accent text-white px-8 py-3 rounded-md font-bold text-lg hover:bg-red-700 transition">
