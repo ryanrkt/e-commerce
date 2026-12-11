@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  /* Le préfixe --color- est OBLIGATOIRE pour que Tailwind génère les classes */
+  --color-brand-500: #334155;
+  --color-brand-600: #1e293b;
+  
+  --color-accent: #e11d48;     /* Génère bg-accent, text-accent, etc. */
+  --color-secondary: #eab308;  /* Génère bg-secondary, text-secondary, etc. */
+}
+
+body {
+  background-color: #f8fafc;
+  color: #1e293b;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
