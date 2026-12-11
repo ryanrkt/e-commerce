@@ -15,7 +15,7 @@ export default function Navbar() {
     <header className="bg-brand-600 text-white sticky top-0 z-50 shadow-md">
       <nav className="mx-auto max-w-7xl px-4 py-4 flex items-center justify-between">
         <Link to="/" className="flex flex-col leading-none">
-          <span className="text-xl font-black tracking-wider text-secondary">SHOPFLOW</span>
+          <span className="text-xl font-black tracking-wider text-secondary">SHOPGo</span>
           <span className="text-[10px] tracking-widest uppercase text-slate-300">E-Commerce</span>
         </Link>
 
